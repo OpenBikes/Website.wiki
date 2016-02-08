@@ -9,3 +9,10 @@ The protocol for adding a new city is the following:
 7. Run the command-line.
 8. Run `collect.py` for 5 minutes.
 9. Run the website and check the city has been added to the home page.
+
+## `remove.py` and `add.py`
+
+The ``add.py`` and ``remove.py`` scripts are command-line tools for adding and removing cities from the data collection process and the website visualization. The ``setup/refresh_cities.sh`` script adds all the cities possible.
+
+- ``python3 manage.py add <provider> <city> <city_real_name> <country> <country_real_name> <predict>``
+- ``python3 manage.py remove <provider> <city> <city_real_name> <country> <country_real_name> <predict>``
