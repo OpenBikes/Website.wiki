@@ -16,3 +16,5 @@ The ``add.py`` and ``remove.py`` scripts are command-line tools for adding and r
 
 - ``python3 manage.py add <provider> <city> <city_real_name> <country> <country_real_name> <predict>``
 - ``python3 manage.py remove <provider> <city> <city_real_name> <country> <country_real_name> <predict>``
+
+`<city>` and `<country>` are database identifiers, the convention is to put them in English.
