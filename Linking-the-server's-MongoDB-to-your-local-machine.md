@@ -1,6 +1,28 @@
-By running `ssh -L 2000:localhost:27017 <ip> -l <user>` with the appropriate credentials, the server's MongoDB will be linked to your port 2000. If your MongoDB version is above 3.2 then you can run `mongodump --archive --db OpenBikes --collection Toulouse --port 2000 | mongorestore --archive --port 27017 --db OpenBikes_DO` to copy the server's data.
+# Using the server's database
 
-You can also connect to [Robomongo](https://robomongo.org/) and use the database through the distant connection after having run the first command, however this will prove to be slow. 
+By running `ssh -L 2000:localhost:27017 <ip> -l <user>` with the appropriate credentials, the server's MongoDB will be linked to your port 2000. You can then connect to [Robomongo](https://robomongo.org/) and use the database through the distant connection after having run the first command. You can also change the `MongoClient()` call in `mongo/__init__.py` to `MongoClient(port=2000)` to use the connection with Pymongo. This way of doing will prove to be slow. 
+
+# Creating a backup Pymongo
+
+- Run `ssh -L 2000:localhost:27017 <ip> -l <user>` into a shell and then open another one.
+- Open a Python interpreter with the newly opened shell.
+- Run the following Python commands
+
+```py
+from pymongo import MongoClient
+
+city = 'Toulouse'
+
+connServer = MongoClient(port=2000)
+connLocal = MongoClient()
+
+connLocal.OpenBikes_Backup[city].insert(list(connServer.OpenBikes[city].find()))
+```
+
+This will copy the collection which has the name `Toulouse` to your local MongoDB instance.
+
+
+# Creating a backup with `mongodump` and `mongorestore`
 
 - [mongodump documentation](https://docs.mongodb.org/manual/reference/program/mongodump/)
 - [mongorestore documentation](https://docs.mongodb.org/manual/reference/program/mongorestore/)
