@@ -19,8 +19,7 @@ connLocal = MongoClient()
 connLocal.OpenBikes_Backup[city].insert(list(connServer.OpenBikes[city].find()))
 ```
 
-This will copy the collection which has the name `Toulouse` to your local MongoDB instance.
-
+This will copy the collection which has the name `Toulouse` to a local MongoDB database called `OpenBikes_Backup`. Change the `__init__.py` in the `mongo` folders appropriately.
 
 # Creating a backup with `mongodump` and `mongorestore`
 
