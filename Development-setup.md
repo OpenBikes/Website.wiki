@@ -33,6 +33,11 @@ If your Google Developers account is properly setup you'll only require one API 
 	- ``ln -sfv /usr/local/opt/mongodb/*.plist ~/Library/LaunchAgents``
 	- ``launchctl load ~/Library/LaunchAgents/homebrew.mxcl.mongodb.plist``
 	- Just to make sure reboot your computer.
+- Install RabbitMQ:
+        - `brew install rabbitmq`
+        - Add `export PATH=$PATH:/usr/local/sbin` to `~/.bash_profile`
+        - source ~/.bash_profile
+        - Run the RabbitMQ server with `rabbitmq-server -detached`
 - Install Python3 if you do not have it. You can install the necessary libraries with the system's Python but this is never recommended. You have two more secure options:
 	- With a [virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/) which will create a folder containing a Python interpreter which you can "activate" to avoid using the system's Python interpreter:
 		- ``pip3 install virtualenv``
