@@ -14,6 +14,7 @@ If your Google Developers account is properly setup you'll only require one API 
 ## Linux
 
 - [Install MongoDB](http://docs.mongodb.org/master/administration/install-on-linux/).
+- [Install RabbitMQ](https://www.rabbitmq.com/install-debian.html)
 - Install Python3 if you do not have it. You can install the necessary libraries with the system's Python but this is never recommended. You have two more secure options:
 	- With a [virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/) which will create a folder containing a Python interpreter which you can "activate" to avoid using the system's Python interpreter:
 		- ``pip3 install virtualenv``
