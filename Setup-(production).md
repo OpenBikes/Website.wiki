@@ -1,6 +1,6 @@
 # Installation guide
 
-Refer to the ``setup.sh`` script for installation procedures.
+Refer to the [`setup.sh`](https://github.com/OpenBikes/Website/blob/master/setup/setup.sh) script for installation procedures.
 
 ## Adding and removing cities
 
