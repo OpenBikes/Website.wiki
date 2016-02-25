@@ -1,16 +1,3 @@
-Whatever you do, run ``refresh_cities.sh`` from the root if you want things to work. Then you will be able to run ``collect.py`` and ``serve.py``. You also have to add a ``keys.json`` file in the ``config/`` folder for the various APIs, the required keys and the links to get them are the following:
-
-	{
-		"google-directions": https://mapzen.com/projects/valhalla,
-		"google-elevation": https://developers.google.com/maps/documentation/elevation/intro,
-		"google-distance": https://www.mapbox.com/developers/api/distance/,
-		"jcdecaux": https://developer.jcdecaux.com/#/opendata/vls?page=getstarted,
-		"keolis": https://data.keolis-rennes.com/fr/accueil.html,
-		"lacub": http://data.bordeaux-metropole.fr/apicub
-	}
-
-If your Google Developers account is properly setup you'll only require one API key for all Google API services.
-
 ## Linux
 
 - [Install MongoDB](http://docs.mongodb.org/master/administration/install-on-linux/).
