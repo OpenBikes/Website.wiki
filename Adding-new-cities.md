@@ -18,4 +18,4 @@ The ``add.py`` and ``remove.py`` scripts are command-line tools for adding and r
 - ``python3 manage.py add <provider> <city> <city_real_name> <city_owm_name> <country> <country_real_name> <predict>``
 - ``python3 manage.py remove <provider> <city> <country>``
 
-`<city>` and `<country>` are database identifiers, the convention is to put them in English. `<city_owm_name>` is a name which [OpenWeatherMap](http://openweathermap.org/find?q=amiens) can identify.
+`<city>` is the name used by the attached data provider.  `<country>` is a database identifier, the convention is to put it in English. `<city_owm_name>` is a name which [OpenWeatherMap](http://openweathermap.org/find?q=amiens) can identify.
