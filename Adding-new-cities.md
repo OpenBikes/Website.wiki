@@ -15,7 +15,7 @@ The protocol for adding a new city is the following:
 
 The ``add.py`` and ``remove.py`` scripts are command-line tools for adding and removing cities from the data collection process and the website visualization. The ``setup/refresh_cities.sh`` script adds all the cities possible.
 
-- ``python3 manage.py add <provider> <city> <city_real_name> <country> <country_real_name> <predict>``
-- ``python3 manage.py remove <provider> <city> <city_real_name> <country> <country_real_name> <predict>``
+- ``python3 manage.py add <provider> <city> <city_real_name> <city_owm_name> <country> <country_real_name> <predict>``
+- ``python3 manage.py remove <provider> <city> <country>``
 
-`<city>` and `<country>` are database identifiers, the convention is to put them in English.
+`<city>` and `<country>` are database identifiers, the convention is to put them in English. `<city_owm_name>` is a name which [OpenWeatherMap](http://openweathermap.org/find?q=amiens) can identify.
